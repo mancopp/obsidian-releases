@@ -82843,5 +82843,12 @@
     "author": "Axel Figge-Wolberg",
     "description": "Reset all checkboxes in the current note, or only in the selected text, with one command. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "axl2026196/reset-checkboxes"
+  },
+  {
+    "id": "paper-and-ink",
+    "name": "Paper & Ink",
+    "author": "mancopp",
+    "description": "Make selected notes look handwritten on real paper, in any color scheme.",
+    "repo": "mancopp/paper-and-ink"
   }
 ]
